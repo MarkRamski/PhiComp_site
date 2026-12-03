@@ -35,30 +35,10 @@ PhiComp_site/
     └── icons/*.svg                             Instagram, WhatsApp, Discord, Drive, Notion
 ```
 
-## Rodando localmente
-
-```bash
-# opção 1 — servidor estático
-python3 -m http.server 8765
-# depois abra http://localhost:8765/
-
-# opção 2 — simplesmente abrir o arquivo
-xdg-open index.html
-```
-
-## Publicando (GitHub Pages)
+## (GitHub Pages)
 
 **Site no ar:** https://markramski.github.io/PhiComp_site/
 **Repositório:** https://github.com/MarkRamski/PhiComp_site
-
-O Pages está configurado para publicar sozinho a partir da branch `main`
-(raiz da pasta). Para atualizar o site no ar:
-
-```bash
-git add .
-git commit -m "descreva a mudança"
-git push
-```
 
 O deploy automático leva cerca de um minuto. Alternativas: Netlify,
 Vercel, Cloudflare Pages — todos gratuitos e sem configuração.
@@ -89,12 +69,6 @@ Extraída do material do próprio grupo (pasta *Identidade Visual* no Drive):
 
 ## Créditos
 
-Textos do manifesto, dos encontros e da bibliografia retirados do material do PhiComp
-(Notion “Boas-Vindas”, Drive e publicações no Instagram). Imagens: identidade visual
-do próprio grupo. A marca da UFMS é a versão oficial “vazada” da pasta pública de logos
-(<https://www.ufms.br/logos-ufms/>); a da FACOM (Grafo de Petersen) vem da arte oficial do
-2º Encontro, na mesma versão monocromática usada pelos cartazes; a do PPgFil é o logo
-oficial do site do programa. Os três aparecem na seção “Quem somos”, recortados das
-margens transparentes para que o espaçamento entre eles seja uniforme. Links oficiais:
+Links oficiais:
 `ufms.br`, `facom.ufms.br` e `ppgfil-fach.ufms.br`. Fontes sob licença SIL Open Font
 License.
