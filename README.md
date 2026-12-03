@@ -63,7 +63,7 @@ Extraída do material do próprio grupo (pasta *Identidade Visual* no Drive):
 
 - Instagram: <https://www.instagram.com/phicomp_ufms/>
 - WhatsApp: <https://gqr.sh/RXbR>
-- Discord: <https://discord.gg/EBhRKHYx>
+- Discord: <https://discord.gg/kqphGxfy7>
 - Google Drive: <https://drive.google.com/drive/folders/13mE6DJsuRCo8AhXj7Nbv9KXm-p5EXtr4>
 - Notion / Apresentação: <https://phicomp.notion.site/PhiComp-29dfc79e2ac9804c831ddb591c4e9251>
 
