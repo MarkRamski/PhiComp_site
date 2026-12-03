@@ -48,21 +48,20 @@ xdg-open index.html
 
 ## Publicando (GitHub Pages)
 
-1. Crie um repositório e envie a pasta:
+**Site no ar:** https://markramski.github.io/PhiComp_site/
+**Repositório:** https://github.com/MarkRamski/PhiComp_site
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Site PhiComp"
-   git branch -M main
-   git remote add origin https://github.com/USUARIO/phicomp-site.git
-   git push -u origin main
-   ```
+O Pages está configurado para publicar sozinho a partir da branch `main`
+(raiz da pasta). Para atualizar o site no ar:
 
-2. Em **Settings → Pages**, escolha `Deploy from a branch` → `main` / `(root)`.
-3. O site fica em `https://USUARIO.github.io/phicomp-site/`.
+```bash
+git add .
+git commit -m "descreva a mudança"
+git push
+```
 
-Alternativas: Netlify, Vercel, Cloudflare Pages — todos gratuitos e sem configuração.
+O deploy automático leva cerca de um minuto. Alternativas: Netlify,
+Vercel, Cloudflare Pages — todos gratuitos e sem configuração.
 
 ## Identidade visual
 
